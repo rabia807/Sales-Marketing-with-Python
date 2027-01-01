@@ -41,7 +41,27 @@ pip install -r requirements.txt
 python customer_churn.py
 ```
 
-The script creates:
+## Run the unit tests
+
+From the **repository root**:
+
+```bash
+python -m pip install -r customer-churn-analysis/requirements.txt
+python -m unittest discover -s customer-churn-analysis -p "test_*.py" -v
+```
+
+Or, from inside the `customer-churn-analysis` folder:
+
+```bash
+python -m pip install -r requirements.txt
+python -m unittest -v
+```
+
+The tests check that synthetic data generation is reproducible, the dataset schema and target are valid, and the model pipeline can fit and return predictions.
+
+## Generated outputs
+
+Running `python customer_churn.py` creates:
 
 - `data/customer_churn_synthetic.csv` — generated synthetic dataset
 - `outputs/evaluation_metrics.json` — held-out model metrics
