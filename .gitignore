@@ -6,3 +6,7 @@ env/
 .env
 .DS_Store
 outputs/*.png
+
+# Generated customer churn demonstration data and analysis outputs
+customer-churn-analysis/data/
+customer-churn-analysis/outputs/
