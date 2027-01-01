@@ -74,11 +74,13 @@ Launch the sales dashboard:
 streamlit run streamlit_app.py
 ```
 
-Launch the portfolio page:
+Launch the portfolio page locally:
 
 ```bash
 streamlit run portfolio_website/app.py
 ```
+
+For publishing the portfolio website, follow [PORTFOLIO_DEPLOYMENT.md](PORTFOLIO_DEPLOYMENT.md). The app is not considered live until a hosted public URL has been tested.
 
 ## Run tests
 
