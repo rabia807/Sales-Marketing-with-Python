@@ -1,4 +1,12 @@
+import sys
 import unittest
+from pathlib import Path
+
+# Make the project folder importable even when tests are launched from the
+# repository root (for example, by an editor or unittest discovery).
+PROJECT_DIR = Path(__file__).resolve().parent
+if str(PROJECT_DIR) not in sys.path:
+    sys.path.insert(0, str(PROJECT_DIR))
 
 from customer_churn import (
     CATEGORICAL_FEATURES,
