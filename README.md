@@ -1,3 +1,5 @@
+[![Sales and Customer Churn Tests](https://github.com/rabia807/Sales-Marketing-with-Python/actions/workflows/customer-churn-tests.yml/badge.svg?branch=main)](https://github.com/rabia807/Sales-Marketing-with-Python/actions/workflows/customer-churn-tests.yml)
+
 # Sales & Marketing Analytics with Python
 
 A portfolio project demonstrating how Python can be used to explore sales performance and marketing campaign effectiveness. The project includes a reproducible analysis script, an interactive Streamlit dashboard, automated data-analysis tests, and a separate portfolio website.
