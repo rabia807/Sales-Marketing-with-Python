@@ -51,6 +51,13 @@ projects = [
         "url": f"{GITHUB}/bayesian-simulation-inference",
         "type": "Statistical computing",
     },
+    {
+        "title": "Customer Churn Analysis with Python",
+        "summary": "A reproducible synthetic-data classification workflow comparing a majority-class baseline with logistic regression and evaluating held-out predictions.",
+        "tools": "Python · pandas · scikit-learn · Matplotlib",
+        "url": f"{GITHUB}/Sales-Marketing-with-Python/tree/main/customer-churn-analysis",
+        "type": "Predictive analytics",
+    },
 ]
 
 st.markdown("""
@@ -79,16 +86,17 @@ with right:
 st.write("")
 st.markdown('<div class="kicker" style="color:#6257dc">Selected work</div>', unsafe_allow_html=True)
 st.header("Portfolio projects")
-cols = st.columns(3, gap="medium")
-for col, project in zip(cols, projects):
-    with col:
-        st.markdown(
-            f'<div class="project"><div class="kicker" style="color:#6257dc">{project["type"]}</div>'
-            f'<h3>{project["title"]}</h3><p class="muted">{project["summary"]}</p>'
-            f'<span class="tag">{project["tools"]}</span></div>',
-            unsafe_allow_html=True,
-        )
-        st.link_button("View repository ↗", project["url"], use_container_width=True)
+for start in range(0, len(projects), 2):
+    cols = st.columns(2, gap="medium")
+    for col, project in zip(cols, projects[start:start + 2]):
+        with col:
+            st.markdown(
+                f'<div class="project"><div class="kicker" style="color:#6257dc">{project["type"]}</div>'
+                f'<h3>{project["title"]}</h3><p class="muted">{project["summary"]}</p>'
+                f'<span class="tag">{project["tools"]}</span></div>',
+                unsafe_allow_html=True,
+            )
+            st.link_button("View project ↗", project["url"], use_container_width=True)
 
 st.write("")
 st.markdown('<div class="kicker" style="color:#6257dc">Tools and methods</div>', unsafe_allow_html=True)
