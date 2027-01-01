@@ -44,6 +44,9 @@ jobs:
           python -m pip install -r requirements.txt
           python -m pip install -r customer-churn-analysis/requirements.txt
 
+      - name: Check Python source syntax
+        run: python -m py_compile sales_marketing_analysis.py streamlit_app.py portfolio_website/app.py customer-churn-analysis/customer_churn.py
+
       - name: Run sales analytics tests
         env:
           MPLBACKEND: Agg
